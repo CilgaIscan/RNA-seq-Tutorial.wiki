@@ -7,7 +7,7 @@ In this wiki, I will explain a very basic tutorial for my RNA-seq analysis pipel
 **Next Generation Sequencing**
      
 **File Formats and Types**
-    - fasta
+    - 
     - fastq
     - Reference Genome(s)
     - BAM/SAM
